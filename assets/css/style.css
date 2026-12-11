@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #242a2c;
+  background: #f4f3ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.business-card {
+  width: min(100%, 440px);
+  padding: 56px 40px 48px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e8e7e2;
+  border-radius: 8px;
+  box-shadow: 0 16px 48px rgb(36 42 44 / 6%);
+}
+
+.logo {
+  display: block;
+  width: min(100%, 190px);
+  height: auto;
+  margin: 0 auto 28px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.description {
+  max-width: 30ch;
+  margin: 14px auto 0;
+  color: #687174;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.membership {
+  margin: 36px 0 0;
+  color: #687174;
+  font-size: 0.875rem;
+}
+
+a {
+  color: #315b56;
+  font-weight: 600;
+  text-decoration-color: #a7bbb6;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #203f3b;
+}
+
+a:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  .business-card {
+    padding: 44px 28px 40px;
+  }
+}

@@ -1,0 +1,7 @@
+title: Prydwen
+description: |
+    Software consultancy specializing in CI/CD, DevOps and Platform Engineering.
+url: https://www.prydwen.se
+baseurl: ""
+include:
+  - CNAME
